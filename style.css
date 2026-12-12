@@ -198,6 +198,7 @@ footer {
   border-radius: 8px;
   padding: 24px;
   margin: 0;
+  min-width: 0;
 }
 #contact-form legend {
   font-family: "Roboto Mono", "Courier New", monospace;
@@ -239,7 +240,7 @@ footer {
   border-color: #e53935;
 }
 .error-msg {
-  color: #e53935;
+  color: #ff6b6b;
   font-size: 0.875rem;
   font-weight: 700;
 }
