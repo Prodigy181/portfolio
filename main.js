@@ -84,9 +84,8 @@
       }
     } else {
       if (!value) {
-        const label = form.querySelector("label[for='" + input.id + "']");
-        const fieldName = label ? label.textContent.replace(/[*\s]+$/, "").trim() : "This field";
-        showError(input, errorEl, "Please enter your " + fieldName.toLowerCase() + ".");
+        const fieldName = input.id === "message" ? "a message" : "your " + input.id;
+        showError(input, errorEl, "Please enter " + fieldName + ".");
         return false;
       }
     }
